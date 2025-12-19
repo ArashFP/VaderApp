@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="VaderApp.Core/VaderApp.Core.csproj" />
+  <Project Path="VaderApp.DataAccess/VaderApp.DataAccess.csproj" />
+  <Project Path="VaderApp.UI/VaderApp.UI.csproj" />
+</Solution>
